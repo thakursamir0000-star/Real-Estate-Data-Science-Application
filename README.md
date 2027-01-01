@@ -19,6 +19,14 @@
 
 ---
 
+**A price with its likely range and the reasons behind it:**
+
+![Predicted price of ₹1.51 crore with an 80% range of ₹1.13 to 1.96 crore and the features that drive it](docs/images/price-prediction.png)
+
+**Price per sq ft by sector:**
+
+![Map of Gurgaon sectors coloured by median price per sq ft](docs/images/sector-map.png)
+
 ## 🔍 Overview
 
 | Module | What it does |
